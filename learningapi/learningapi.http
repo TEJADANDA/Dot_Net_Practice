@@ -1,0 +1,6 @@
+@learningapi_HostAddress = http://localhost:5028
+
+GET {{learningapi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
